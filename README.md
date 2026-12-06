@@ -47,6 +47,14 @@
     sudo systemctl enable --now tlp.service
     ```
 - librewolf
+- vulkan-tools
+- vulkan-intel
+- wireguard-tools
+- dunst
+- intel-media-driver
+- kdeconnect
+- github-cli
+- nemo
 
 ## AUR
 - vmware-keymaps
@@ -68,10 +76,17 @@
 ### RubyGems
 - vimgolf
 
+## Instal scripts
+- llama.cpp
+- opencode
+- moodle-cli
+
 ## Build
 - paru
+- llm-visuals
 
 # TODO
-- [ ] Lock screen
+- [x] Lock screen
 - [ ] quickshell
-- [ ] fonts
+    - [ ] Add notification from quickshell instead of dunst
+- [x] fonts

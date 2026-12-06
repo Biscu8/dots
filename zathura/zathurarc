@@ -37,8 +37,8 @@ set render-loading-bg "#242836"
 set render-loading-fg "#59EEF5"
 
 # Selection
-set highlight-color "#F263EE"
-set highlight-active-color "#59EEF5"
+set highlight-color "#F263EEAA"
+set highlight-active-color "#59EEF5AA"
 
 # Recoloring
 set recolor true
